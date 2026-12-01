@@ -15,7 +15,7 @@
 <rect width="1200" height="420" rx="20" fill="url(#bg)"/>
 <rect x=".5" y=".5" width="1199" height="419" rx="20" fill="none" stroke="#30363d"/>
 <text class="t" x="40" y="52">Activity · last 12 months</text>
-<text class="s" x="40" y="78">Updated daily by GitHub Actions · 30 Nov 2026</text>
+<text class="s" x="40" y="78">Updated daily by GitHub Actions · 01 Dec 2026</text>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.00s" fill="freeze"/><rect class="tile" x="40" y="104" width="128" height="92" rx="14"/><text class="num" x="104" y="152" text-anchor="middle">234</text><text class="cap" x="104" y="178" text-anchor="middle">CONTRIBUTIONS</text></g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.15s" fill="freeze"/><rect class="tile" x="180" y="104" width="128" height="92" rx="14"/><text class="num" x="244" y="152" text-anchor="middle">4</text><text class="cap" x="244" y="178" text-anchor="middle">DAY STREAK</text></g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.30s" fill="freeze"/><rect class="tile" x="320" y="104" width="128" height="92" rx="14"/><text class="num" x="384" y="152" text-anchor="middle">4</text><text class="cap" x="384" y="178" text-anchor="middle">BEST STREAK</text></g>
@@ -26,40 +26,40 @@
 <polyline points="40.0,385.0 50.6,379.0 61.2,385.0 71.8,383.0 82.4,385.0 92.9,385.0 103.5,385.0 114.1,385.0 124.7,385.0 135.3,385.0 145.9,385.0 156.5,385.0 167.1,385.0 177.6,385.0 188.2,385.0 198.8,385.0 209.4,385.0 220.0,385.0 230.6,385.0 241.2,385.0 251.8,385.0 262.4,385.0 272.9,385.0 283.5,385.0 294.1,385.0 304.7,385.0 315.3,385.0 325.9,383.0 336.5,385.0 347.1,385.0 357.6,378.0 368.2,380.0 378.8,385.0 389.4,385.0 400.0,385.0 410.6,385.0 421.2,365.0 431.8,385.0 442.4,385.0 452.9,385.0 463.5,382.0 474.1,385.0 484.7,381.0 495.3,385.0 505.9,385.0 516.5,385.0 527.1,385.0 537.6,385.0 548.2,347.0 558.8,275.0 569.4,357.0 580.0,376.0" fill="none" stroke="#5b8cff" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="748" stroke-dashoffset="748"><animate attributeName="stroke-dashoffset" from="748" to="0" dur="2s" begin=".3s" fill="freeze"/></polyline>
 <circle cx="580.0" cy="376.0" r="5" fill="#5b8cff" opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="2.2s" fill="freeze"/><animate attributeName="r" values="5;9;5" dur="1.6s" begin="2.3s" repeatCount="indefinite"/></circle>
 <text class="cap" x="640" y="108">CONTRIBUTIONS PER MONTH</text>
-<rect x="646.0" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="8.7" dur=".9s" begin="0.40s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="341.3" dur=".9s" begin="0.40s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
-<text class="v" x="661.7" y="333.3" text-anchor="middle" opacity="0">7<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.20s" fill="freeze"/></text>
-<text class="m" x="661.7" y="372" text-anchor="middle">Dec</text>
+<rect x="646.0" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="3.0" dur=".9s" begin="0.40s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="347.0" dur=".9s" begin="0.40s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<text class="v" x="661.7" y="339.0" text-anchor="middle" opacity="0">1<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.20s" fill="freeze"/></text>
+<text class="m" x="661.7" y="372" text-anchor="middle">Jan</text>
 <rect x="689.3" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="3.0" dur=".9s" begin="0.48s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="347.0" dur=".9s" begin="0.48s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
-<text class="v" x="705.0" y="339.0" text-anchor="middle" opacity="0">1<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.28s" fill="freeze"/></text>
-<text class="m" x="705.0" y="372" text-anchor="middle">Jan</text>
+<text class="v" x="705.0" y="339.0" text-anchor="middle" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.28s" fill="freeze"/></text>
+<text class="m" x="705.0" y="372" text-anchor="middle">Feb</text>
 <rect x="732.7" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="3.0" dur=".9s" begin="0.56s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="347.0" dur=".9s" begin="0.56s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
 <text class="v" x="748.3" y="339.0" text-anchor="middle" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.36s" fill="freeze"/></text>
-<text class="m" x="748.3" y="372" text-anchor="middle">Feb</text>
+<text class="m" x="748.3" y="372" text-anchor="middle">Mar</text>
 <rect x="776.0" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="3.0" dur=".9s" begin="0.64s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="347.0" dur=".9s" begin="0.64s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
 <text class="v" x="791.7" y="339.0" text-anchor="middle" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.44s" fill="freeze"/></text>
-<text class="m" x="791.7" y="372" text-anchor="middle">Mar</text>
+<text class="m" x="791.7" y="372" text-anchor="middle">Apr</text>
 <rect x="819.3" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="3.0" dur=".9s" begin="0.72s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="347.0" dur=".9s" begin="0.72s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
 <text class="v" x="835.0" y="339.0" text-anchor="middle" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.52s" fill="freeze"/></text>
-<text class="m" x="835.0" y="372" text-anchor="middle">Apr</text>
+<text class="m" x="835.0" y="372" text-anchor="middle">May</text>
 <rect x="862.7" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="3.0" dur=".9s" begin="0.80s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="347.0" dur=".9s" begin="0.80s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
-<text class="v" x="878.3" y="339.0" text-anchor="middle" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.60s" fill="freeze"/></text>
-<text class="m" x="878.3" y="372" text-anchor="middle">May</text>
-<rect x="906.0" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="3.0" dur=".9s" begin="0.88s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="347.0" dur=".9s" begin="0.88s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
-<text class="v" x="921.7" y="339.0" text-anchor="middle" opacity="0">2<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.68s" fill="freeze"/></text>
-<text class="m" x="921.7" y="372" text-anchor="middle">Jun</text>
-<rect x="949.3" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="14.9" dur=".9s" begin="0.96s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="335.1" dur=".9s" begin="0.96s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
-<text class="v" x="965.0" y="327.1" text-anchor="middle" opacity="0">12<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.76s" fill="freeze"/></text>
-<text class="m" x="965.0" y="372" text-anchor="middle">Jul</text>
-<rect x="992.7" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="24.9" dur=".9s" begin="1.04s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="325.1" dur=".9s" begin="1.04s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
-<text class="v" x="1008.3" y="317.1" text-anchor="middle" opacity="0">20<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.84s" fill="freeze"/></text>
-<text class="m" x="1008.3" y="372" text-anchor="middle">Aug</text>
-<rect x="1036.0" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="3.7" dur=".9s" begin="1.12s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="346.3" dur=".9s" begin="1.12s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
-<text class="v" x="1051.7" y="338.3" text-anchor="middle" opacity="0">3<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.92s" fill="freeze"/></text>
-<text class="m" x="1051.7" y="372" text-anchor="middle">Sep</text>
-<rect x="1079.3" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="5.0" dur=".9s" begin="1.20s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="345.0" dur=".9s" begin="1.20s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
-<text class="v" x="1095.0" y="337.0" text-anchor="middle" opacity="0">4<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="2.00s" fill="freeze"/></text>
-<text class="m" x="1095.0" y="372" text-anchor="middle">Oct</text>
-<rect x="1122.7" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="230.0" dur=".9s" begin="1.28s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="120.0" dur=".9s" begin="1.28s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
-<text class="v" x="1138.3" y="112.0" text-anchor="middle" opacity="0">185<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="2.08s" fill="freeze"/></text>
-<text class="m" x="1138.3" y="372" text-anchor="middle">Nov</text>
+<text class="v" x="878.3" y="339.0" text-anchor="middle" opacity="0">2<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.60s" fill="freeze"/></text>
+<text class="m" x="878.3" y="372" text-anchor="middle">Jun</text>
+<rect x="906.0" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="14.9" dur=".9s" begin="0.88s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="335.1" dur=".9s" begin="0.88s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<text class="v" x="921.7" y="327.1" text-anchor="middle" opacity="0">12<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.68s" fill="freeze"/></text>
+<text class="m" x="921.7" y="372" text-anchor="middle">Jul</text>
+<rect x="949.3" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="24.9" dur=".9s" begin="0.96s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="325.1" dur=".9s" begin="0.96s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<text class="v" x="965.0" y="317.1" text-anchor="middle" opacity="0">20<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.76s" fill="freeze"/></text>
+<text class="m" x="965.0" y="372" text-anchor="middle">Aug</text>
+<rect x="992.7" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="3.7" dur=".9s" begin="1.04s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="346.3" dur=".9s" begin="1.04s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<text class="v" x="1008.3" y="338.3" text-anchor="middle" opacity="0">3<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.84s" fill="freeze"/></text>
+<text class="m" x="1008.3" y="372" text-anchor="middle">Sep</text>
+<rect x="1036.0" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="5.0" dur=".9s" begin="1.12s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="345.0" dur=".9s" begin="1.12s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<text class="v" x="1051.7" y="337.0" text-anchor="middle" opacity="0">4<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.92s" fill="freeze"/></text>
+<text class="m" x="1051.7" y="372" text-anchor="middle">Oct</text>
+<rect x="1079.3" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="230.0" dur=".9s" begin="1.20s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="120.0" dur=".9s" begin="1.20s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<text class="v" x="1095.0" y="112.0" text-anchor="middle" opacity="0">185<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="2.00s" fill="freeze"/></text>
+<text class="m" x="1095.0" y="372" text-anchor="middle">Nov</text>
+<rect x="1122.7" y="350" width="31.3" height="0" rx="5" fill="url(#bar)"><animate attributeName="height" from="0" to="3.0" dur=".9s" begin="1.28s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/><animate attributeName="y" from="350" to="347.0" dur=".9s" begin="1.28s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>
+<text class="v" x="1138.3" y="339.0" text-anchor="middle" opacity="0">0<animate attributeName="opacity" from="0" to="1" dur=".3s" begin="2.08s" fill="freeze"/></text>
+<text class="m" x="1138.3" y="372" text-anchor="middle">Dec</text>
 </svg>
